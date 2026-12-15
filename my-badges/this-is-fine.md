@@ -4,7 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/5250ng/5250ng/pull/1">#1</a>: [enhancement] UI Improvements
 - <a href="https://github.com/5250ng/5250ng/pull/5">#5</a>: [bugfix] missing scriptExecutor cleanup when closing a tab
 - <a href="https://github.com/5250ng/5250ng/pull/6">#6</a>: [bugfix] missing row bounds check in readScreenText()
 - <a href="https://github.com/5250ng/5250ng/pull/8">#8</a>: [bugfix] lexer silently accepting unterminated string literals
