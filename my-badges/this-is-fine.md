@@ -177,6 +177,24 @@ Pull requests:
 - <a href="https://github.com/5250ng/5250ng/pull/834">#834</a>: [bugfix] Fix deletion of persisted user theme sources (Fixes #821)
 - <a href="https://github.com/5250ng/5250ng/pull/835">#835</a>: [bugfix] Fix operator reporting of session log write failures (Fixes #822)
 - <a href="https://github.com/5250ng/5250ng/pull/837">#837</a>: [bugfix] Fix terminal font fallback and glyph sizing (Fixes #824)
+- <a href="https://github.com/5250ng/5250ng/pull/842">#842</a>: [enhancement] Fix missing session PCAP recording (Fixes #839)
+- <a href="https://github.com/5250ng/5250ng/pull/867">#867</a>: [enhancement] Fix missing offline PCAP video rendering (Fixes #845)
+- <a href="https://github.com/5250ng/5250ng/pull/868">#868</a>: [enhancement] Fix missing terminal theme file APIs (Fixes #848)
+- <a href="https://github.com/5250ng/5250ng/pull/869">#869</a>: [bugfix] Fix CRT compositing in terminal captures
+- <a href="https://github.com/5250ng/5250ng/pull/870">#870</a>: [bugfix] Fix built-in theme draft inheritance (Fixes #848)
+- <a href="https://github.com/5250ng/5250ng/pull/871">#871</a>: [enhancement] Fix missing MCP theme and session catalog (Fixes #853)
+- <a href="https://github.com/5250ng/5250ng/pull/872">#872</a>: [enhancement] Fix missing MCP session background image control (Fixes #855)
+- <a href="https://github.com/5250ng/5250ng/pull/873">#873</a>: [enhancement] Fix missing MCP session background color control (Fixes #856)
+- <a href="https://github.com/5250ng/5250ng/pull/874">#874</a>: [enhancement] Fix missing MCP session background removal (Fixes #857)
+- <a href="https://github.com/5250ng/5250ng/pull/875">#875</a>: [enhancement] Fix missing MCP session CRT controls (Fixes #858)
+- <a href="https://github.com/5250ng/5250ng/pull/876">#876</a>: [enhancement] Fix missing MCP session CRT removal (Fixes #859)
+- <a href="https://github.com/5250ng/5250ng/pull/877">#877</a>: [enhancement] Fix missing MCP session theme reset (Fixes #860)
+- <a href="https://github.com/5250ng/5250ng/pull/880">#880</a>: [enhancement] Fix missing MCP file themes for sessions (Fixes #861)
+- <a href="https://github.com/5250ng/5250ng/pull/881">#881</a>: [enhancement] Fix missing MCP theme import (Fixes #862)
+- <a href="https://github.com/5250ng/5250ng/pull/883">#883</a>: [enhancement] Fix missing MCP offline PCAP rendering (Fixes #850)
+- <a href="https://github.com/5250ng/5250ng/pull/892">#892</a>: [bugfix] Fix MCP cancellation on protocol session eviction (Fixes #888)
+- <a href="https://github.com/5250ng/5250ng/pull/894">#894</a>: [bugfix] Fix malformed relative cursor axis handling (Fixes #889)
+- <a href="https://github.com/5250ng/5250ng/pull/895">#895</a>: [bugfix] Fix unreadable directory results in MCP list_files (Fixes #887)
 - <a href="https://github.com/5250ng/5250ng/pull/2">#2</a>: [enhancement] Improve macros and scripts
 
 
