@@ -4,7 +4,7 @@
 
 Pull requests:
 
-- <a href="https://github.com/5250ng/5250ng/pull/35">#35</a>: [enhancement] Add CLI option to start a session by its name or a path to a JSON sav…
+- <a href="https://github.com/5250ng/5250ng/pull/41">#41</a>: [enhancement] Improved settings UI
 - <a href="https://github.com/5250ng/5250ng/pull/43">#43</a>: [enhancement] Created MCP server
 - <a href="https://github.com/5250ng/5250ng/pull/44">#44</a>: [enhancement] Removed file transfer feature for now
 - <a href="https://github.com/5250ng/5250ng/pull/45">#45</a>: [enhancement] same uis for dropdown menus on all target platforms
@@ -268,6 +268,7 @@ Pull requests:
 - <a href="https://github.com/5250ng/5250ng/pull/1062">#1062</a>: [bugfix] Fix Python MCP CLI reading before the first host display (Fixes #965)
 - <a href="https://github.com/5250ng/5250ng/pull/1063">#1063</a>: [bugfix] Fix typed text rejecting embedded control characters (Fixes #962)
 - <a href="https://github.com/5250ng/5250ng/pull/1065">#1065</a>: [bugfix] Update the 5250script submodule for merged bug fixes
+- <a href="https://github.com/5250ng/5250ng/pull/1071">#1071</a>: [bugfix] Fix Windows and macOS CI failures (Fixes #1070)
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
