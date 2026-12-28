@@ -4,10 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/5250ng/5250ng/pull/86">#86</a>: [enhancement] Add virtual 5250 keyboard with user-configurable key remapping (#85)
-- <a href="https://github.com/5250ng/5250ng/pull/94">#94</a>: [bugfix] Fix Logger::setLogFile leaving m_logStream dangling on reopen failure (#93)
-- <a href="https://github.com/5250ng/5250ng/pull/96">#96</a>: [bugfix] Fix stale connect-timeout lambda aborting later TN5250 reconnects (#95)
-- <a href="https://github.com/5250ng/5250ng/pull/98">#98</a>: [bugfix] Fix stray std::cout from tn5250 WTD unmarshal by bumping submodule (#97)
 - <a href="https://github.com/5250ng/5250ng/pull/105">#105</a>: [bugfix] Fix garbled document-editor screen by bumping tn5250 submodule (#103)
 - <a href="https://github.com/TheManticoreProject/Manticore/pull/461">#461</a>: Fix GetRemoteServerTime returning the zero time (#382)
 - <a href="https://github.com/TheManticoreProject/Manticore/pull/535">#535</a>: SMB2: QUERY_INFO/SET_INFO + file management, and MS-FSCC structures (#534)
