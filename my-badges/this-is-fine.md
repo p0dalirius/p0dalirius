@@ -4,7 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/5250ng/5250ng/pull/105">#105</a>: [bugfix] Fix garbled document-editor screen by bumping tn5250 submodule (#103)
 - <a href="https://github.com/TheManticoreProject/Manticore/pull/461">#461</a>: Fix GetRemoteServerTime returning the zero time (#382)
 - <a href="https://github.com/TheManticoreProject/Manticore/pull/535">#535</a>: SMB2: QUERY_INFO/SET_INFO + file management, and MS-FSCC structures (#534)
 - <a href="https://github.com/TheManticoreProject/Manticore/pull/719">#719</a>: Add ESE/JET-Blue database reader (windows/database/ese) (#709)
